@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv
+env/
+venv/
+
+# Data (Too large for GitHub)
+data/*.csv
+data/*.pcap
+
+# Models (Optional: Keep if small, ignore if >100MB)
+models_deep/*.h5
+models_deep/*.keras
+
+# VS Code
+.vscode/
